@@ -1,0 +1,28 @@
+nav {
+  background: rgb(0, 0, 0);
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+.button-1 {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+}
+
+.button-1 a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  transition: 0.3s;
+}
+
+.button-1 a:hover {
+  background-color: #ff9800;
+  border-radius: 20px;
+}

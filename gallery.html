@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<nav class="button-1">
+    <a href="index.html">الرئيسية </a>
+    <a href="artists.html">فنانين</a>
+</nav>
+<link rel="stylesheet" href="gallery style.css">
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #eee;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: 0.50s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* LIGHTBOX */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox img {
+            max-width: 80%;
+            border-radius: 10px;
+        }
+
+        .image-arrange {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .image-arrange img {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 style="text-align:center;">🖼️ أعمال فنية</h2>
+
+    <div class=" gallery  image-arrange">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg">
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg/330px-Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg">
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg/500px-Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg">
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Leonardo_da_Vinci_Benois_Madonna.jpg/330px-Leonardo_da_Vinci_Benois_Madonna.jpg">
+        <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Leonardo_da_Vinci_attributed_-_Madonna_Litta.jpg/330px-Leonardo_da_Vinci_attributed_-_Madonna_Litta.jpg">
+        <img src="images/1000002336.jpg">
+        <img src="images/1000002337.jpg">
+        <img src="images/1000002339.jpg">
+        <img src="images/1000002338.jpg">
+    </div>
+
+    <div class="lightbox" onclick="closeImg()">
+        <img id="bigImg">
+    </div>
+
+    <script>
+        const images = document.querySelectorAll(".gallery img");
+        const lightbox = document.querySelector(".lightbox");
+        const bigImg = document.getElementById("bigImg");
+
+        images.forEach(img => {
+            img.onclick = () => {
+                lightbox.style.display = "flex";
+                bigImg.src = img.src;
+            }
+        });
+
+        function closeImg() {
+            lightbox.style.display = "none";
+        }
+    </script>
+</body>
+
+</html>

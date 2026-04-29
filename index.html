@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفن - </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Cairo", Arial, sans-serif;
+            background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+            line-height: 1.8;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #1e1e2f, #3a3a5a);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            opacity: 0.8;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #222;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #ff9800;
+            border-radius: 20px;
+        }
+
+        /* SECTIONS */
+        section {
+            background: white;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 900px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transform: translateY(30px);
+            opacity: 0;
+            animation: slideUp 1s forwards;
+        }
+
+        section:nth-child(even) {
+            animation-delay: 0.3s;
+        }
+
+        section:nth-child(odd) {
+            animation-delay: 0.6s;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        p {
+            color: #555;
+        }
+
+        /* IMAGES */
+        img {
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 10px;
+            transition: transform 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1e1e2f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>🎨 الفن</h1>
+        <p> - السنة التاسعة أساسي</p>
+    </header>
+
+    <nav>
+        <a href="#intro">المقدمة</a>
+        <a href="#types">الأنواع</a>
+        <a href="#role">الدور</a>
+        <a href="#development">الشخصية</a>
+        <a href="#tech">التكنولوجيا</a>
+    </nav>
+
+    <section id="intro">
+        <h2>ما هو الفن؟</h2>
+        <p>
+            الفنّ هو مجال واسع تتعدّد فيه التعاريف، لكنه يبقى قبل كلّ شيء وسيلة للتعبير عن الذات وما يختلج داخل الإنسان
+            من مشاعر وأفكار، إذ يترجم الفنان أحاسيسه إلى أشكال مرئية أو مسموعة أو حركيّة. كما يُعدّ الفنّ إضفاءً للجمال
+            على الأشياء، حيث يعمل على تحويل الواقع العادي إلى صور مميّزة تنبض بالإبداع والذوق الرفيع. وهو أيضًا تنظيم
+            وترتيب لمجموعة من العناصر بطريقة منسّقة ومتناسقة تمنح العمل الفني جاذبيّة وتأثيرًا خاصًا في المتلقّي. لذلك
+            يمكن القول إنّ الفنّ يجمع بين التعبير والإبداع والجمال، ويعكس رؤية الإنسان للعالم من حوله بأسلوب فريد
+            ومبتكر.
+            .
+        </p>
+        <img src="images/ما هو الفن؟.png">
+    </section>
+
+    <section id="types">
+        <p>
+        <div>
+            <h1>أبرز تصنيفات وأنواع الفنون:</h1>
+        </div>
+        <div>
+            الفنون التشكيلية (البصرية):تعتمد على تشكيل المواد وتتضمن:
+        </div>
+        <div>الرسم والتصوير:استخدام الألوان والأدوات على الأسطح</div>
+        <div>النحت:تجسيد أشكال ثلاثية الأبعاد.</div>
+        <div>العمارة: تصميم وبناء الهياكل.</div>
+        <div>الفنون الزخرفية والخط العربي: فنون تجميلية.</div>
+        <div>فنون الأداء (الحركية والسمعية) تعتمد على الحركة والوقت:</div>
+        <div>الموسيقى: العزف والغناء.</div>
+        <div>الرقص: حركات جسدية تعبيرية.</div>
+        <div>المسرح والتمثيل: أداء أدوار فنية.</div>
+        <div>الفنون الأدبية: وتشمل الشعر، والنثر، والقصة، والرواية.</div>
+        <div>الفنون السبعة (التصنيف التقليدي):
+            العمارة.
+            النحت.
+            الفنون البصرية (رسم، تصوير).
+            الموسيقى.
+            الأدب.
+            الرقص.
+            السينما.
+        </div>
+
+        <div>-بالإضافة إلى ذلك، توجد الفنون الحديثة مثل الفوتوغرافيا (التصوير الضوئي)، وفنون التصميم الرقمي، والفنون
+            التطبيقية</div>
+
+        </p>
+        <img src="images/arabic .png.png">
+    </section>
+    <div>
+        <section id="role">
+            <img src="images/ChatGPT Image Apr 28, 2026, 05_37_43 PM.png">
+        </section>
+    </div>
+
+    <section id="development">
+        <img src="images/الفن وتنمية الشخصية.png">
+    </section>
+
+    <section id="tech">
+        <h2>1. تصميم واجهات المستخدم (UI/UX)</h2>
+        <p>
+        <div>
+            يظهر دور الفن في البرمجة من خلال تصميم واجهات التطبيقات، حيث يجمع المبرمج بين الألوان، الخطوط، والتنظيم
+            البصري ليخلق تجربة مريحة وجذابة للمستخدم. فالتصميم هنا ليس مجرد شكل، بل وسيلة لتسهيل الاستعمال وتحسين
+            التفاعل.
+        </div>
+        <h2>🎮 2. تطوير الألعاب (Game Development)</h2>
+        <div>
+            في الألعاب، تتجلى العلاقة بين الفن والبرمجة عبر دمج الشخصيات، الخلفيات، والمؤثرات في مشهد واحد متكامل.
+            المبرمج يحوّل هذا العمل الفني إلى تجربة تفاعلية تجعل اللاعب يعيش داخل العالم الرقمي.
+
+        </div>
+        <h2>🤖 3. الذكاء الاصطناعي والفن</h2>
+        <div> يعتمد الذكاء الاصطناعي على البرمجة لإنتاج أعمال فنية مبتكرة، حيث يتم تدريب الخوارزميات على إنشاء صور
+            ولوحات تجمع بين الخيال والتقنية، مما يبرز كيف يمكن للكود أن يتحول إلى أداة إبداع
+        </div>
+        <h2>🌐 4. تصميم المواقع الإلكترونية</h2>
+        <div>تصميم المواقع يجمع بين الفن والبرمجة في صورة واحدة متكاملة، حيث يتم تحويل الأفكار الإبداعية إلى صفحات رقمية
+            منظمة وجذابة باستخدام لغات البرمجة المختلفة.
+        </div>
+        <h2>🎬 5. الرسوم المتحركة والمؤثرات البصرية</h2>
+        <div> تُظهر الرسوم المتحركة كيف يندمج الفن مع البرمجة في صورة واحدة، حيث تتحول الرسومات إلى مشاهد متحركة بفضل
+            الأكواد التي تتحكم في الحركة والزمن والمؤثرات.
+        </div>
+        </p>
+        <img src="images/gkh.png">
+        <p>
+        <h2>✨ خاتمة</h2>
+        <div>يتّضح أن الفن في التكنولوجيا، خاصة في البرمجة، ليس عنصرًا ثانويًا بل هو أساس الإبداع. فالصورة الواحدة في كل
+            مجال تعبّر عن تداخل الجمال مع التقنية، مما يجعل النتائج أكثر تأثيرًا وابتكارًا.
+        </div>
+
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 | مشروع الفن - السنة التاسعة</p>
+    </footer>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="gallery.html">أعمال</a>
+        <a href="artists.html">فنانين</a>
+    </nav>
+</body>
+
+</html>
